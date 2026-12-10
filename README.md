@@ -1,23 +1,31 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Building useful things. Software, systems and personal AI." width="100%" />
+  <img src="assets/profile-banner.svg" alt="Usman Abid — Senior Software Engineer. Architecture, full-stack development and AI." width="100%" />
 </p>
 
-I build software, work through difficult problems, and keep improving through practice. My current focus is personal AI, thoughtful product experiences, and dependable systems.
+I’m **Usman Abid**, a Senior Software Engineer working across software architecture, full-stack development and AI integrations. I turn complex requirements into dependable products, with attention to the systems behind the screen and the experience in front of it.
 
-### What I’m building
+[Portfolio](https://usman-abid.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/usman-abid/)
 
-**Companion by TerniFold** — a personal desktop companion focused on learning from reviewed corrections, useful memory, privacy and sensible AI costs. In active development, with Windows, macOS and Linux as the release targets.
+### What I focus on
+
+- **Architecture and back-end systems** — clear APIs, sound data models and services that are easier to maintain and scale.
+- **Full-stack product development** — bringing together reliable application logic and carefully built interfaces.
+- **AI in real products** — integrating models into useful workflows, with attention to evaluation, cost and operational reliability.
+
+I also enjoy mentoring engineers, reviewing code and improving the way teams deliver software. I’m interested in the decisions that make a product work well today and remain understandable tomorrow.
+
+### What I’m building now
+
+**Companion by TerniFold** is a personal desktop AI companion focused on learning from reviewed corrections, useful memory, privacy and sensible AI costs. It is in active development, with Windows, macOS and Linux as the release targets.
 
 ### Organisations
 
 [TerniFold](https://github.com/TerniFold) · [HelioForgeCo](https://github.com/HelioForgeCo) · [SlipStreamCo](https://github.com/SlipStreamCo) · [TheSysnetic](https://github.com/TheSysnetic)
 
-### How I approach the work
+### Tools I work with
 
-Clear interfaces. Careful engineering. Small, useful improvements that compound over time.
-
-Explore the organisations above for public work. Much of my day-to-day work happens in private repositories; the contribution graph includes anonymised activity from that work.
+TypeScript · JavaScript · Node.js · NestJS · React · Next.js · Python · PostgreSQL · Redis · AWS · Docker
 
 ---
 
-**Currently working with:** TypeScript · JavaScript · Python · desktop applications · AI APIs
+Most of my day-to-day work happens in private repositories. The contribution graph includes anonymised activity from that work; explore the organisations above for public projects.
