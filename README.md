@@ -6,20 +6,17 @@ I build software, work through difficult problems, and keep improving through pr
 
 ### What I’m building
 
-**[Companion by TerniFold](https://github.com/TerniFold/website)** — a personal desktop companion focused on learning from reviewed corrections, useful memory, privacy and sensible AI costs. In active development, with Windows, macOS and Linux as the release targets.
+**Companion by TerniFold** — a personal desktop companion focused on learning from reviewed corrections, useful memory, privacy and sensible AI costs. In active development, with Windows, macOS and Linux as the release targets.
 
-### Where I work
+### Organisations
 
-- **[TerniFold](https://github.com/TerniFold)** — Companion and personal AI.
-- **[HelioForgeCo](https://github.com/HelioForgeCo)** — [public website source](https://github.com/HelioForgeCo/helioforge-website).
-- **[SlipStreamCo](https://github.com/SlipStreamCo)** — ongoing work in private repositories.
-- **[TheSysnetic](https://github.com/TheSysnetic)** — [explore public projects](https://github.com/orgs/TheSysnetic/repositories?type=public).
+[TerniFold](https://github.com/TerniFold) · [HelioForgeCo](https://github.com/HelioForgeCo) · [SlipStreamCo](https://github.com/SlipStreamCo) · [TheSysnetic](https://github.com/TheSysnetic)
 
 ### How I approach the work
 
 Clear interfaces. Careful engineering. Small, useful improvements that compound over time.
 
-You’ll find public projects linked above. Much of my day-to-day work happens in private repositories; the contribution graph includes anonymised activity from that work.
+Explore the organisations above for public work. Much of my day-to-day work happens in private repositories; the contribution graph includes anonymised activity from that work.
 
 ---
 

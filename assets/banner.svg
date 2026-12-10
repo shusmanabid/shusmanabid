@@ -3,11 +3,6 @@
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2b"/><stop offset="1" stop-color="#080e17"/></linearGradient><linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7e8ff"/><stop offset="1" stop-color="#5088b4"/></linearGradient></defs>
 <rect width="1600" height="440" rx="28" fill="url(#bg)"/>
 <path d="M1110 440 1370 0M1220 440 1480 0M1330 440 1590 0" stroke="#96d3ef" stroke-opacity=".07" stroke-width="1"/>
-<circle cx="1375" cy="220" r="160" fill="none" stroke="#9bd5ee" stroke-opacity=".12"/>
-<circle cx="1375" cy="220" r="120" fill="none" stroke="#9bd5ee" stroke-opacity=".07"/>
-<path d="m1290 158 85-44 142 82v85l-142-82-85 44Z" fill="url(#ribbon)" opacity=".9"/>
-<path d="m1290 247 85-48v220l-85-49Z" fill="url(#ribbon)" opacity=".5" transform="translate(0 -40)"/>
-<path d="m1375 253 114-64v85l-114 64Z" fill="url(#ribbon)" opacity=".75"/>
 <text x="76" y="82" fill="#9ed4ec" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">SHUSMANABID</text>
 <text x="72" y="201" fill="#f3f8fc" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="-2">Building useful things.</text>
 <text x="76" y="263" fill="#a2b3c5" font-family="Arial,sans-serif" font-size="27">Software. Systems. Personal AI.</text>
