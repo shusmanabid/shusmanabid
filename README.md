@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Building useful things. Software, systems and personal AI." width="100%" />
+  <img src="assets/profile-banner.svg" alt="Building useful things. Software, systems and personal AI." width="100%" />
 </p>
 
 I build software, work through difficult problems, and keep improving through practice. My current focus is personal AI, thoughtful product experiences, and dependable systems.
