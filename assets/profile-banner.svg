@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+<title id="title">Usman Abid — Senior Software Engineer</title><desc id="desc">Architecture, full-stack development and AI.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2b"/><stop offset="1" stop-color="#080e17"/></linearGradient><linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7e8ff"/><stop offset="1" stop-color="#5088b4"/></linearGradient></defs>
+<rect width="1600" height="440" rx="28" fill="url(#bg)"/>
+<path d="M1110 440 1370 0M1220 440 1480 0M1330 440 1590 0" stroke="#96d3ef" stroke-opacity=".07" stroke-width="1"/>
+<text x="76" y="82" fill="#9ed4ec" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">USMAN ABID</text>
+<text x="72" y="201" fill="#f3f8fc" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Ideas into reliable software.</text>
+<text x="76" y="263" fill="#a2b3c5" font-family="Arial,sans-serif" font-size="27">Architecture · Full-stack engineering · AI</text>
+<path d="M76 324h46" stroke="#9ed4ec" stroke-width="3"/>
+<text x="143" y="330" fill="#91a5b9" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">BUILD · LEARN · IMPROVE</text>
+</svg>

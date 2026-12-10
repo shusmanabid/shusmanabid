@@ -1,52 +1,31 @@
-# Usman Abid — Portfolio
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Usman Abid — Senior Software Engineer. Architecture, full-stack development and AI." width="100%" />
+</p>
 
-Personal portfolio built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS v4**,
-**Motion** and **React Three Fiber**.
+I’m **Usman Abid**, a Senior Software Engineer working across software architecture, full-stack development and AI integrations. I turn complex requirements into dependable products, with attention to the systems behind the screen and the experience in front of it.
 
-Two fixed WebGL layers sit behind the page:
+[Portfolio](https://usman-abid.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/usman-abid/)
 
-- **Aurora** — a soft, half-resolution colour wash whose palette follows the section in view.
-- **Particle typography** — ~15k particles assemble into the name on load, scatter from the cursor,
-  burst into a faint starfield as you scroll, and regroup as "Let's talk" at the contact section.
-  They sample the real HTML headings (`[data-particles]`), which stay in the page for screen readers
-  and become visible when WebGL is unavailable or reduced motion is requested.
+### What I focus on
 
-Scroll-driven sections (Motion): sticky experience progress, sideways-scrolling capability words,
-and a pinned horizontal "coverflow" project gallery.
+- **Architecture and back-end systems** — clear APIs, sound data models and services that are easier to maintain and scale.
+- **Full-stack product development** — bringing together reliable application logic and carefully built interfaces.
+- **AI in real products** — integrating models into useful workflows, with attention to evaluation, cost and operational reliability.
 
-## Getting started
+I also enjoy mentoring engineers, reviewing code and improving the way teams deliver software. I’m interested in the decisions that make a product work well today and remain understandable tomorrow.
 
-```bash
-npm install
-npm run dev        # http://localhost:3000
-```
+### What I’m building now
 
-| Script              | What it does                      |
-| ------------------- | --------------------------------- |
-| `npm run dev`       | Start the dev server (Turbopack)  |
-| `npm run build`     | Production build                  |
-| `npm start`         | Serve the production build        |
-| `npm run lint`      | ESLint (Next.js core web vitals)  |
-| `npm run typecheck` | TypeScript, no emit               |
-| `npm run format`    | Prettier + Tailwind class sorting |
+**Companion by TerniFold** is a personal desktop AI companion focused on learning from reviewed corrections, useful memory, privacy and sensible AI costs. It is in active development, with Windows, macOS and Linux as the release targets.
 
-Set `NEXT_PUBLIC_SITE_URL` (e.g. `https://usmanabid.dev`) in production so Open Graph images resolve.
+### Organisations
 
-## Editing content
+[TerniFold](https://github.com/TerniFold) · [HelioForgeCo](https://github.com/HelioForgeCo) · [SlipStreamCo](https://github.com/SlipStreamCo) · [TheSysnetic](https://github.com/TheSysnetic)
 
-All copy (profile, experience, projects, capabilities, education) lives in
-[`src/content/site.ts`](src/content/site.ts). Project logos are in `public/assets/projects/`.
+### Tools I work with
 
-## Structure
+TypeScript · JavaScript · Node.js · NestJS · React · Next.js · Python · PostgreSQL · Redis · AWS · Docker
 
-```
-src/
-  app/                 layout, page, global styles (Tailwind v4 theme tokens)
-  content/site.ts      every piece of text on the site
-  components/
-    layout/            header, footer, smooth scrolling (Lenis)
-    sections/          Hero, About, Experience, Capabilities, Work, Contact
-    three/             backdrop canvases, aurora + particle shaders, text sampler
-    ui/motion.tsx      reveal / text animation primitives
-  lib/                 small hooks (media queries, clock, in-viewport, scroll-to)
-```
+---
+
+Most of my day-to-day work happens in private repositories. The contribution graph includes anonymised activity from that work; explore the organisations above for public projects.
